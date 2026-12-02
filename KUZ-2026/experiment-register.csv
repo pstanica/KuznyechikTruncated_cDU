@@ -1,0 +1,7 @@
+id,scope,status,workers,seed,record,notes
+VAL-01,encryption arithmetic,passed except known round interface,,20261202,validation/logs/encryption-validation.log,reference source unchanged
+VAL-02,statistical validation,passed,,20261202,validation/logs/statistics-validation.log,controlled counts and synthetic data
+VAL-03,round and whitening tests,passed,,,validation/logs/rounds-validation.log,324 comparisons per test family
+VAL-04,synthetic multiprocessing,matching fingerprint reported,,20261202,validation/results/report.json,standalone log not supplied
+VAL-05,synthetic integration,complete report; partial log,4,20261202,validation/results/report-4-workers.json,shared CSV
+VAL-06,synthetic integration,passed,8,20261202,validation/results/report.json,shared CSV

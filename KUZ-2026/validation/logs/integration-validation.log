@@ -1,0 +1,47 @@
+PASS: 1 workers match serial counts
+PASS: 2 workers match serial counts
+PASS: 8 workers match serial counts
+PASS: Exact observation accounting
+PASS: Matches previously validated synthetic histogram
+PASS: Binomial implementations agree
+PASS: Pearson agrees with direct formula
+PASS: G agrees with direct formula
+PASS: Energy agrees with Pearson identity
+PASS: CSV category indexing
+PASS: CSV round trip preserves all counts
+PASS: JSON round trip preserves report
+{
+  "purpose": "synthetic validation only",
+  "utc": "2026-12-02T21:10:12.022143+00:00",
+  "python": "3.14.3 (main, Mar  8 2026, 09:55:32) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "source_sha256": "51fe7f5d75b420356c09f1c87a308be560422ad7e1432185eb854e32a9f9c4f3",
+  "dependency_sha256": "97a6cda245426ce18868bbe64fafc32d7e3c3b5424b1170f02c37bb40ca04725",
+  "master_seed": 20261202,
+  "chunk_size": 4096,
+  "logical_tasks": 25,
+  "workers": 8,
+  "start_method": "spawn",
+  "histogram_sha256": "8d4e5e3c15d41a36378cb467255ef394cd38dad17fb67617b787cea031bdbc7c",
+  "csv_sha256": "b47cea5545089612e0616a4a2fdae3b130f98431260112dd8c9f89ae0c2c3499",
+  "statistics": {
+    "n": 100003,
+    "categories": 256,
+    "category": 0,
+    "count": 407,
+    "reference_probability": 0.00390625,
+    "estimate": 0.00406987790366289,
+    "ratio": 1.0418887433376998,
+    "upper_tail": 0.20978040376051788,
+    "ci95": [
+      0.0036847297831256423,
+      0.00448421146333721
+    ],
+    "pearson": 240.7690069297921,
+    "g": 241.40705276447682,
+    "energy": -5.5588704906415e-07
+  }
+}
+ALL SYNTHETIC INTEGRATION TESTS PASSED

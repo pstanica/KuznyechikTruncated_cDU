@@ -1,0 +1,5 @@
+PASS: 1 workers match serial counts
+PASS: 2 workers match serial counts
+PASS: 4 workers match serial counts
+PASS: Exact observation accounting
+PASS: Matches previously validated synthetic histogram
